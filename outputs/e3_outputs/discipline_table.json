@@ -1,0 +1,32 @@
+[
+  {
+    "line": "A",
+    "versions": 15,
+    "active": "v7",
+    "auto_promoted": 1,
+    "gate_rejected": 7,
+    "rolled_back_or_reverted": 1,
+    "verify_failed_rollback": 0,
+    "manual_verified_passed": 2
+  },
+  {
+    "line": "B",
+    "versions": 12,
+    "active": "v5",
+    "auto_promoted": 0,
+    "gate_rejected": 4,
+    "rolled_back_or_reverted": 0,
+    "verify_failed_rollback": 0,
+    "manual_verified_passed": 3
+  },
+  {
+    "line": "C",
+    "versions": 13,
+    "active": "v5",
+    "auto_promoted": 0,
+    "gate_rejected": 7,
+    "rolled_back_or_reverted": 0,
+    "verify_failed_rollback": 1,
+    "manual_verified_passed": 1
+  }
+]

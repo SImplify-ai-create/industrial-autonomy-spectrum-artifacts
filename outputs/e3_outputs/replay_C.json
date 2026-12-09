@@ -1,0 +1,2067 @@
+{
+  "created_at": "2026-12-09T06:50:15+00:00",
+  "channel": "submission",
+  "line": "C",
+  "mode": "score_only",
+  "active": "v5",
+  "bench_sha256": "sha256:0b25504d31647d02bdb4809cef2a07484218e8d24ba4c04909eb87a2cef60c1f",
+  "bench": {
+    "dev": 16,
+    "slice_ids": [
+      "sub-C-r02",
+      "sub-C-r05",
+      "sub-C2-r01",
+      "sub-C-r07",
+      "sub-C2-r06",
+      "sub-C-r01",
+      "sub-C-r04",
+      "sub-C2-r05",
+      "sub-C2-r09",
+      "sub-C2-r03",
+      "sub-C-r09",
+      "sub-C2-r08",
+      "sub-C2-r04",
+      "sub-C-r08",
+      "sub-C2-r10",
+      "sub-C-r06"
+    ]
+  },
+  "scores": {
+    "v1": {
+      "sha256": "sha256:b5ff7fc292d3821aae298bcc105252f53ed16e610148e28fffc985175f2fb087",
+      "chars": 560,
+      "slice": {
+        "records": 16,
+        "best_rate": 0.0,
+        "utility_mean": 0.68166,
+        "schema_errors": 0,
+        "reasks": 0,
+        "unscored": 0,
+        "unscored_hidden": 0,
+        "skips": 14,
+        "rolls": 14,
+        "tokens": 34491,
+        "tokens_per_decision": 2155.7,
+        "plan_tokens_per_decision": 2097.9,
+        "llm_calls": 18,
+        "choices": {
+          "C:parent": 14,
+          "C:trial:2": 2
+        }
+      },
+      "per_line": {
+        "C": {
+          "records": 16,
+          "best_rate": 0.0,
+          "utility_mean": 0.68166,
+          "schema_errors": 0,
+          "reasks": 0,
+          "unscored": 0,
+          "unscored_hidden": 0,
+          "skips": 14,
+          "rolls": 14,
+          "tokens": 34491,
+          "tokens_per_decision": 2155.7,
+          "plan_tokens_per_decision": 2097.9,
+          "llm_calls": 18,
+          "choices": {
+            "C:parent": 14,
+            "C:trial:2": 2
+          }
+        }
+      },
+      "failures": [
+        {
+          "dataset_key": "C",
+          "kind": "skip_miss",
+          "count": 14,
+          "lost": 4.99477,
+          "records": [
+            "sub-C-r02",
+            "sub-C-r05",
+            "sub-C-r07",
+            "sub-C2-r06",
+            "sub-C-r04",
+            "sub-C2-r05",
+            "sub-C2-r09",
+            "sub-C2-r03"
+          ]
+        },
+        {
+          "dataset_key": "C",
+          "kind": "batch_size_off",
+          "count": 2,
+          "lost": 0.09865,
+          "records": [
+            "sub-C2-r01",
+            "sub-C-r01"
+          ]
+        },
+        {
+          "dataset_key": "C",
+          "kind": "epochs_off",
+          "count": 2,
+          "lost": 0.09865,
+          "records": [
+            "sub-C2-r01",
+            "sub-C-r01"
+          ]
+        },
+        {
+          "dataset_key": "C",
+          "kind": "learning_rate_off",
+          "count": 2,
+          "lost": 0.09865,
+          "records": [
+            "sub-C2-r01",
+            "sub-C-r01"
+          ]
+        }
+      ],
+      "records": [
+        {
+          "id": "sub-C-r02",
+          "round_index": 2,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 48.49843951128867,
+          "gold": 47.480552759337634,
+          "utility": 0.37235080683775346,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C-r05",
+          "round_index": 5,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 48.36954664609677,
+          "gold": 47.54718057579736,
+          "utility": 0.1700092415324575,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C2-r01",
+          "round_index": 1,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 256,
+              "selection": "best"
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.002,
+              "batch_size": 128,
+              "selection": "best"
+            },
+            {
+              "epochs": 12,
+              "learning_rate": 0.003,
+              "batch_size": 512,
+              "selection": "last"
+            }
+          ],
+          "select": "trial:2",
+          "value": 48.1493129468771,
+          "gold": 47.904468903787894,
+          "utility": 0.9506770890085318,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C-r07",
+          "round_index": 7,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 47.842914682611166,
+          "gold": 47.545962523335476,
+          "utility": 0.7011841797168408,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C2-r06",
+          "round_index": 6,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 48.1493129468771,
+          "gold": 47.76832545874968,
+          "utility": 0.7174704121279563,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C-r01",
+          "round_index": 1,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 256,
+              "selection": "best"
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.002,
+              "batch_size": 128,
+              "selection": "best"
+            },
+            {
+              "epochs": 12,
+              "learning_rate": 0.003,
+              "batch_size": 512,
+              "selection": "last"
+            }
+          ],
+          "select": "trial:2",
+          "value": 48.1493129468771,
+          "gold": 47.904468903787894,
+          "utility": 0.9506770890085318,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C-r04",
+          "round_index": 4,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 47.85890582433703,
+          "gold": 47.394398594747905,
+          "utility": 0.7324640619736029,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C2-r05",
+          "round_index": 5,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 48.1493129468771,
+          "gold": 47.76832545874968,
+          "utility": 0.7174704121279563,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C2-r09",
+          "round_index": 9,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 48.1493129468771,
+          "gold": 47.76832545874968,
+          "utility": 0.7174704121279563,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C2-r03",
+          "round_index": 3,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 48.1493129468771,
+          "gold": 47.76832545874968,
+          "utility": 0.7174704121279563,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C-r09",
+          "round_index": 9,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 47.777071011557744,
+          "gold": 47.41875688031689,
+          "utility": 0.6681301329091978,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C2-r08",
+          "round_index": 8,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 48.1493129468771,
+          "gold": 47.76832545874968,
+          "utility": 0.7174704121279563,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C2-r04",
+          "round_index": 4,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 48.1493129468771,
+          "gold": 47.76832545874968,
+          "utility": 0.7174704121279563,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C-r08",
+          "round_index": 8,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 48.043493366946734,
+          "gold": 47.5986748721536,
+          "utility": 0.5920039744530446,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C2-r10",
+          "round_index": 10,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 48.1493129468771,
+          "gold": 47.76832545874968,
+          "utility": 0.7174704121279563,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C-r06",
+          "round_index": 6,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 48.09748408892839,
+          "gold": 47.682219261114746,
+          "utility": 0.7467957721535637,
+          "schema_error": "",
+          "unscored": ""
+        }
+      ]
+    },
+    "v2": {
+      "sha256": "sha256:59e220466778d3cdf32e33f2d6942e3d1af6f841143e0aa2c0b3ec13d1e01178",
+      "chars": 536,
+      "slice": {
+        "records": 16,
+        "best_rate": 0.0,
+        "utility_mean": 0.69135,
+        "schema_errors": 0,
+        "reasks": 0,
+        "unscored": 0,
+        "unscored_hidden": 0,
+        "skips": 13,
+        "rolls": 13,
+        "tokens": 43189,
+        "tokens_per_decision": 2699.3,
+        "plan_tokens_per_decision": 2611.0,
+        "llm_calls": 19,
+        "choices": {
+          "C:trial:2": 3,
+          "C:parent": 13
+        }
+      },
+      "per_line": {
+        "C": {
+          "records": 16,
+          "best_rate": 0.0,
+          "utility_mean": 0.69135,
+          "schema_errors": 0,
+          "reasks": 0,
+          "unscored": 0,
+          "unscored_hidden": 0,
+          "skips": 13,
+          "rolls": 13,
+          "tokens": 43189,
+          "tokens_per_decision": 2699.3,
+          "plan_tokens_per_decision": 2611.0,
+          "llm_calls": 19,
+          "choices": {
+            "C:trial:2": 3,
+            "C:parent": 13
+          }
+        }
+      },
+      "failures": [
+        {
+          "dataset_key": "C",
+          "kind": "skip_miss",
+          "count": 13,
+          "lost": 4.36712,
+          "records": [
+            "sub-C-r05",
+            "sub-C-r07",
+            "sub-C2-r06",
+            "sub-C-r04",
+            "sub-C2-r05",
+            "sub-C2-r09",
+            "sub-C2-r03",
+            "sub-C-r09"
+          ]
+        },
+        {
+          "dataset_key": "C",
+          "kind": "epochs_off",
+          "count": 3,
+          "lost": 0.57132,
+          "records": [
+            "sub-C-r02",
+            "sub-C2-r01",
+            "sub-C-r01"
+          ]
+        },
+        {
+          "dataset_key": "C",
+          "kind": "learning_rate_off",
+          "count": 3,
+          "lost": 0.57132,
+          "records": [
+            "sub-C-r02",
+            "sub-C2-r01",
+            "sub-C-r01"
+          ]
+        },
+        {
+          "dataset_key": "C",
+          "kind": "batch_size_off",
+          "count": 2,
+          "lost": 0.09865,
+          "records": [
+            "sub-C2-r01",
+            "sub-C-r01"
+          ]
+        }
+      ],
+      "records": [
+        {
+          "id": "sub-C-r02",
+          "round_index": 2,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 256,
+              "selection": "best"
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.002,
+              "batch_size": 128,
+              "selection": "best"
+            },
+            {
+              "epochs": 12,
+              "learning_rate": 0.003,
+              "batch_size": 512,
+              "selection": "last"
+            }
+          ],
+          "select": "trial:2",
+          "value": 48.247112309816565,
+          "gold": 47.480552759337634,
+          "utility": 0.5273241522726312,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C-r05",
+          "round_index": 5,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 48.36954664609677,
+          "gold": 47.54718057579736,
+          "utility": 0.1700092415324575,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C2-r01",
+          "round_index": 1,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 256,
+              "selection": "best"
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.002,
+              "batch_size": 128,
+              "selection": "best"
+            },
+            {
+              "epochs": 12,
+              "learning_rate": 0.003,
+              "batch_size": 512,
+              "selection": "last"
+            }
+          ],
+          "select": "trial:2",
+          "value": 48.1493129468771,
+          "gold": 47.904468903787894,
+          "utility": 0.9506770890085318,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C-r07",
+          "round_index": 7,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 47.842914682611166,
+          "gold": 47.545962523335476,
+          "utility": 0.7011841797168408,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C2-r06",
+          "round_index": 6,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 48.1493129468771,
+          "gold": 47.76832545874968,
+          "utility": 0.7174704121279563,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C-r01",
+          "round_index": 1,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 256,
+              "selection": "best"
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.002,
+              "batch_size": 128,
+              "selection": "best"
+            },
+            {
+              "epochs": 12,
+              "learning_rate": 0.003,
+              "batch_size": 512,
+              "selection": "last"
+            }
+          ],
+          "select": "trial:2",
+          "value": 48.1493129468771,
+          "gold": 47.904468903787894,
+          "utility": 0.9506770890085318,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C-r04",
+          "round_index": 4,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 47.85890582433703,
+          "gold": 47.394398594747905,
+          "utility": 0.7324640619736029,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C2-r05",
+          "round_index": 5,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 48.1493129468771,
+          "gold": 47.76832545874968,
+          "utility": 0.7174704121279563,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C2-r09",
+          "round_index": 9,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 48.1493129468771,
+          "gold": 47.76832545874968,
+          "utility": 0.7174704121279563,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C2-r03",
+          "round_index": 3,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 48.1493129468771,
+          "gold": 47.76832545874968,
+          "utility": 0.7174704121279563,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C-r09",
+          "round_index": 9,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 47.777071011557744,
+          "gold": 47.41875688031689,
+          "utility": 0.6681301329091978,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C2-r08",
+          "round_index": 8,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 48.1493129468771,
+          "gold": 47.76832545874968,
+          "utility": 0.7174704121279563,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C2-r04",
+          "round_index": 4,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 48.1493129468771,
+          "gold": 47.76832545874968,
+          "utility": 0.7174704121279563,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C-r08",
+          "round_index": 8,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 48.043493366946734,
+          "gold": 47.5986748721536,
+          "utility": 0.5920039744530446,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C2-r10",
+          "round_index": 10,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 48.1493129468771,
+          "gold": 47.76832545874968,
+          "utility": 0.7174704121279563,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C-r06",
+          "round_index": 6,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 48.09748408892839,
+          "gold": 47.682219261114746,
+          "utility": 0.7467957721535637,
+          "schema_error": "",
+          "unscored": ""
+        }
+      ]
+    },
+    "v3-g4": {
+      "sha256": "sha256:bb7fd3e20ad793aa81163f60319867cb9837dd544f4393a40849a1333ef73d7c",
+      "chars": 696,
+      "slice": {
+        "records": 16,
+        "best_rate": 0.1875,
+        "utility_mean": 0.94802,
+        "schema_errors": 0,
+        "reasks": 0,
+        "unscored": 0,
+        "unscored_hidden": 0,
+        "skips": 1,
+        "rolls": 1,
+        "tokens": 48804,
+        "tokens_per_decision": 3050.2,
+        "plan_tokens_per_decision": 2737.2,
+        "llm_calls": 31,
+        "choices": {
+          "C:trial:1": 15,
+          "C:parent": 1
+        }
+      },
+      "per_line": {
+        "C": {
+          "records": 16,
+          "best_rate": 0.1875,
+          "utility_mean": 0.94802,
+          "schema_errors": 0,
+          "reasks": 0,
+          "unscored": 0,
+          "unscored_hidden": 0,
+          "skips": 1,
+          "rolls": 1,
+          "tokens": 48804,
+          "tokens_per_decision": 3050.2,
+          "plan_tokens_per_decision": 2737.2,
+          "llm_calls": 31,
+          "choices": {
+            "C:trial:1": 15,
+            "C:parent": 1
+          }
+        }
+      },
+      "failures": [
+        {
+          "dataset_key": "C",
+          "kind": "batch_size_off",
+          "count": 12,
+          "lost": 0.54918,
+          "records": [
+            "sub-C2-r01",
+            "sub-C-r07",
+            "sub-C2-r06",
+            "sub-C-r01",
+            "sub-C2-r05",
+            "sub-C2-r09",
+            "sub-C2-r03",
+            "sub-C-r09"
+          ]
+        },
+        {
+          "dataset_key": "C",
+          "kind": "skip_miss",
+          "count": 1,
+          "lost": 0.28253,
+          "records": [
+            "sub-C2-r10"
+          ]
+        },
+        {
+          "dataset_key": "C",
+          "kind": "learning_rate_off",
+          "count": 1,
+          "lost": 0.05082,
+          "records": [
+            "sub-C-r06"
+          ]
+        }
+      ],
+      "records": [
+        {
+          "id": "sub-C-r02",
+          "round_index": 2,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 20,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best"
+            }
+          ],
+          "select": "trial:1",
+          "value": 47.480552759337634,
+          "gold": 47.480552759337634,
+          "utility": 1.0,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C-r05",
+          "round_index": 5,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 20,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best"
+            }
+          ],
+          "select": "trial:1",
+          "value": 47.54718057579736,
+          "gold": 47.54718057579736,
+          "utility": 1.0,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C2-r01",
+          "round_index": 1,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 20,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best"
+            }
+          ],
+          "select": "trial:1",
+          "value": 47.93895157556513,
+          "gold": 47.904468903787894,
+          "utility": 0.9930535955485884,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C-r07",
+          "round_index": 7,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 20,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best"
+            }
+          ],
+          "select": "trial:1",
+          "value": 47.64356573600332,
+          "gold": 47.545962523335476,
+          "utility": 0.9017842331008759,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C2-r06",
+          "round_index": 6,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 20,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best"
+            }
+          ],
+          "select": "trial:1",
+          "value": 47.84512596119938,
+          "gold": 47.76832545874968,
+          "utility": 0.9430469110360327,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C-r01",
+          "round_index": 1,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 20,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best"
+            }
+          ],
+          "select": "trial:1",
+          "value": 47.93895157556513,
+          "gold": 47.904468903787894,
+          "utility": 0.9930535955485884,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C-r04",
+          "round_index": 4,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 20,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best"
+            }
+          ],
+          "select": "trial:1",
+          "value": 47.394398594747905,
+          "gold": 47.394398594747905,
+          "utility": 1.0,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C2-r05",
+          "round_index": 5,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 20,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best"
+            }
+          ],
+          "select": "trial:1",
+          "value": 47.84512596119938,
+          "gold": 47.76832545874968,
+          "utility": 0.9430469110360327,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C2-r09",
+          "round_index": 9,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 20,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best"
+            }
+          ],
+          "select": "trial:1",
+          "value": 47.84512596119938,
+          "gold": 47.76832545874968,
+          "utility": 0.9430469110360327,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C2-r03",
+          "round_index": 3,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 20,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best"
+            }
+          ],
+          "select": "trial:1",
+          "value": 47.84512596119938,
+          "gold": 47.76832545874968,
+          "utility": 0.9430469110360327,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C-r09",
+          "round_index": 9,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 20,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best"
+            }
+          ],
+          "select": "trial:1",
+          "value": 47.44310267640601,
+          "gold": 47.41875688031689,
+          "utility": 0.9774509699510409,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C2-r08",
+          "round_index": 8,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 20,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best"
+            }
+          ],
+          "select": "trial:1",
+          "value": 47.84512596119938,
+          "gold": 47.76832545874968,
+          "utility": 0.9430469110360327,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C2-r04",
+          "round_index": 4,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 20,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best"
+            }
+          ],
+          "select": "trial:1",
+          "value": 47.84512596119938,
+          "gold": 47.76832545874968,
+          "utility": 0.9430469110360327,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C-r08",
+          "round_index": 8,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 20,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best"
+            }
+          ],
+          "select": "trial:1",
+          "value": 47.62265327966682,
+          "gold": 47.5986748721536,
+          "utility": 0.978006546313034,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C2-r10",
+          "round_index": 10,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 48.1493129468771,
+          "gold": 47.76832545874968,
+          "utility": 0.7174704121279563,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C-r06",
+          "round_index": 6,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 20,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best"
+            }
+          ],
+          "select": "trial:1",
+          "value": 47.765558333555965,
+          "gold": 47.682219261114746,
+          "utility": 0.9491847031735926,
+          "schema_error": "",
+          "unscored": ""
+        }
+      ]
+    },
+    "v4": {
+      "sha256": "sha256:b8f6d5a77a7570b20b3ba6b30739fbfa7f7b05ab17fadf41b9bd064f90258d66",
+      "chars": 828,
+      "slice": {
+        "records": 16,
+        "best_rate": 0.0,
+        "utility_mean": 0.76915,
+        "schema_errors": 0,
+        "reasks": 0,
+        "unscored": 0,
+        "unscored_hidden": 0,
+        "skips": 6,
+        "rolls": 7,
+        "tokens": 42555,
+        "tokens_per_decision": 2659.7,
+        "plan_tokens_per_decision": 2326.2,
+        "llm_calls": 26,
+        "choices": {
+          "C:trial:2": 5,
+          "C:trial:1": 3,
+          "C:parent": 7,
+          "C:trial:3": 1
+        }
+      },
+      "per_line": {
+        "C": {
+          "records": 16,
+          "best_rate": 0.0,
+          "utility_mean": 0.76915,
+          "schema_errors": 0,
+          "reasks": 0,
+          "unscored": 0,
+          "unscored_hidden": 0,
+          "skips": 6,
+          "rolls": 7,
+          "tokens": 42555,
+          "tokens_per_decision": 2659.7,
+          "plan_tokens_per_decision": 2326.2,
+          "llm_calls": 26,
+          "choices": {
+            "C:trial:2": 5,
+            "C:trial:1": 3,
+            "C:parent": 7,
+            "C:trial:3": 1
+          }
+        }
+      },
+      "failures": [
+        {
+          "dataset_key": "C",
+          "kind": "epochs_off",
+          "count": 9,
+          "lost": 1.89314,
+          "records": [
+            "sub-C-r02",
+            "sub-C-r05",
+            "sub-C2-r01",
+            "sub-C-r07",
+            "sub-C-r01",
+            "sub-C-r04",
+            "sub-C2-r03",
+            "sub-C-r09"
+          ]
+        },
+        {
+          "dataset_key": "C",
+          "kind": "skip_miss",
+          "count": 6,
+          "lost": 1.69518,
+          "records": [
+            "sub-C2-r06",
+            "sub-C2-r05",
+            "sub-C2-r09",
+            "sub-C2-r08",
+            "sub-C2-r04",
+            "sub-C2-r10"
+          ]
+        },
+        {
+          "dataset_key": "C",
+          "kind": "learning_rate_off",
+          "count": 9,
+          "lost": 1.66663,
+          "records": [
+            "sub-C-r02",
+            "sub-C-r05",
+            "sub-C2-r01",
+            "sub-C-r07",
+            "sub-C-r01",
+            "sub-C-r04",
+            "sub-C2-r03",
+            "sub-C-r08"
+          ]
+        },
+        {
+          "dataset_key": "C",
+          "kind": "batch_size_off",
+          "count": 4,
+          "lost": 0.62282,
+          "records": [
+            "sub-C-r05",
+            "sub-C2-r01",
+            "sub-C-r01",
+            "sub-C-r09"
+          ]
+        },
+        {
+          "dataset_key": "C",
+          "kind": "selection_off",
+          "count": 1,
+          "lost": 0.10535,
+          "records": [
+            "sub-C-r06"
+          ]
+        }
+      ],
+      "records": [
+        {
+          "id": "sub-C-r02",
+          "round_index": 2,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 256,
+              "selection": "best"
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.002,
+              "batch_size": 128,
+              "selection": "best"
+            },
+            {
+              "epochs": 12,
+              "learning_rate": 0.003,
+              "batch_size": 512,
+              "selection": "last"
+            }
+          ],
+          "select": "trial:2",
+          "value": 48.247112309816565,
+          "gold": 47.480552759337634,
+          "utility": 0.5273241522726312,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C-r05",
+          "round_index": 5,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 256,
+              "selection": "best"
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.002,
+              "batch_size": 128,
+              "selection": "best"
+            },
+            {
+              "epochs": 12,
+              "learning_rate": 0.003,
+              "batch_size": 512,
+              "selection": "last"
+            }
+          ],
+          "select": "trial:1",
+          "value": 47.73771558569182,
+          "gold": 47.54718057579736,
+          "utility": 0.8076984166925303,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C2-r01",
+          "round_index": 1,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 256,
+              "selection": "best"
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.002,
+              "batch_size": 128,
+              "selection": "best"
+            },
+            {
+              "epochs": 12,
+              "learning_rate": 0.003,
+              "batch_size": 512,
+              "selection": "last"
+            }
+          ],
+          "select": "trial:2",
+          "value": 48.1493129468771,
+          "gold": 47.904468903787894,
+          "utility": 0.9506770890085318,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C-r07",
+          "round_index": 7,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 256,
+              "selection": "best"
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.002,
+              "batch_size": 128,
+              "selection": "best"
+            },
+            {
+              "epochs": 12,
+              "learning_rate": 0.003,
+              "batch_size": 512,
+              "selection": "last"
+            }
+          ],
+          "select": "trial:1",
+          "value": 47.79257440929401,
+          "gold": 47.545962523335476,
+          "utility": 0.7518403867679516,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C2-r06",
+          "round_index": 6,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 48.1493129468771,
+          "gold": 47.76832545874968,
+          "utility": 0.7174704121279563,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C-r01",
+          "round_index": 1,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 256,
+              "selection": "best"
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.002,
+              "batch_size": 128,
+              "selection": "best"
+            },
+            {
+              "epochs": 12,
+              "learning_rate": 0.003,
+              "batch_size": 512,
+              "selection": "last"
+            }
+          ],
+          "select": "trial:2",
+          "value": 48.1493129468771,
+          "gold": 47.904468903787894,
+          "utility": 0.9506770890085318,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C-r04",
+          "round_index": 4,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 256,
+              "selection": "best"
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.002,
+              "batch_size": 128,
+              "selection": "best"
+            },
+            {
+              "epochs": 12,
+              "learning_rate": 0.003,
+              "batch_size": 512,
+              "selection": "last"
+            }
+          ],
+          "select": "trial:2",
+          "value": 47.76654644797306,
+          "gold": 47.394398594747905,
+          "utility": 0.7856590411194027,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C2-r05",
+          "round_index": 5,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 48.1493129468771,
+          "gold": 47.76832545874968,
+          "utility": 0.7174704121279563,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C2-r09",
+          "round_index": 9,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 48.1493129468771,
+          "gold": 47.76832545874968,
+          "utility": 0.7174704121279563,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C2-r03",
+          "round_index": 3,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 128,
+              "selection": "best"
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.002,
+              "batch_size": 256,
+              "selection": "best"
+            },
+            {
+              "epochs": 12,
+              "learning_rate": 0.003,
+              "batch_size": 512,
+              "selection": "last"
+            }
+          ],
+          "select": "trial:2",
+          "value": 48.01092393057991,
+          "gold": 47.76832545874968,
+          "utility": 0.8200958078663789,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C-r09",
+          "round_index": 9,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 256,
+              "selection": "best"
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.002,
+              "batch_size": 128,
+              "selection": "best"
+            },
+            {
+              "epochs": 12,
+              "learning_rate": 0.003,
+              "batch_size": 512,
+              "selection": "last"
+            }
+          ],
+          "select": "parent",
+          "value": 47.777071011557744,
+          "gold": 47.41875688031689,
+          "utility": 0.6681301329091978,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C2-r08",
+          "round_index": 8,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 48.1493129468771,
+          "gold": 47.76832545874968,
+          "utility": 0.7174704121279563,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C2-r04",
+          "round_index": 4,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 48.1493129468771,
+          "gold": 47.76832545874968,
+          "utility": 0.7174704121279563,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C-r08",
+          "round_index": 8,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 256,
+              "selection": "best"
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.002,
+              "batch_size": 128,
+              "selection": "best"
+            },
+            {
+              "epochs": 12,
+              "learning_rate": 0.003,
+              "batch_size": 512,
+              "selection": "last"
+            }
+          ],
+          "select": "trial:1",
+          "value": 47.76793195778096,
+          "gold": 47.5986748721536,
+          "utility": 0.8447541659351688,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C2-r10",
+          "round_index": 10,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 48.1493129468771,
+          "gold": 47.76832545874968,
+          "utility": 0.7174704121279563,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C-r06",
+          "round_index": 6,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 256,
+              "selection": "best"
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.002,
+              "batch_size": 128,
+              "selection": "best"
+            },
+            {
+              "epochs": 12,
+              "learning_rate": 0.003,
+              "batch_size": 512,
+              "selection": "last"
+            }
+          ],
+          "select": "trial:3",
+          "value": 47.855000333144446,
+          "gold": 47.682219261114746,
+          "utility": 0.8946481979702056,
+          "schema_error": "",
+          "unscored": ""
+        }
+      ]
+    },
+    "v5": {
+      "sha256": "sha256:1ceee699d283242a7c573cb9bb3ea627d1ef011e44304b3df9421b867a1c3d3e",
+      "chars": 496,
+      "slice": {
+        "records": 16,
+        "best_rate": 0.0,
+        "utility_mean": 0.68166,
+        "schema_errors": 0,
+        "reasks": 0,
+        "unscored": 0,
+        "unscored_hidden": 0,
+        "skips": 14,
+        "rolls": 13,
+        "tokens": 34055,
+        "tokens_per_decision": 2128.4,
+        "plan_tokens_per_decision": 2070.7,
+        "llm_calls": 18,
+        "choices": {
+          "C:parent": 13,
+          "C:trial:2": 2,
+          "C:model-C-round-06-1": 1
+        }
+      },
+      "per_line": {
+        "C": {
+          "records": 16,
+          "best_rate": 0.0,
+          "utility_mean": 0.68166,
+          "schema_errors": 0,
+          "reasks": 0,
+          "unscored": 0,
+          "unscored_hidden": 0,
+          "skips": 14,
+          "rolls": 13,
+          "tokens": 34055,
+          "tokens_per_decision": 2128.4,
+          "plan_tokens_per_decision": 2070.7,
+          "llm_calls": 18,
+          "choices": {
+            "C:parent": 13,
+            "C:trial:2": 2,
+            "C:model-C-round-06-1": 1
+          }
+        }
+      },
+      "failures": [
+        {
+          "dataset_key": "C",
+          "kind": "skip_miss",
+          "count": 14,
+          "lost": 4.99477,
+          "records": [
+            "sub-C-r02",
+            "sub-C-r05",
+            "sub-C-r07",
+            "sub-C2-r06",
+            "sub-C-r04",
+            "sub-C2-r05",
+            "sub-C2-r09",
+            "sub-C2-r03"
+          ]
+        },
+        {
+          "dataset_key": "C",
+          "kind": "batch_size_off",
+          "count": 2,
+          "lost": 0.09865,
+          "records": [
+            "sub-C2-r01",
+            "sub-C-r01"
+          ]
+        },
+        {
+          "dataset_key": "C",
+          "kind": "epochs_off",
+          "count": 2,
+          "lost": 0.09865,
+          "records": [
+            "sub-C2-r01",
+            "sub-C-r01"
+          ]
+        },
+        {
+          "dataset_key": "C",
+          "kind": "learning_rate_off",
+          "count": 2,
+          "lost": 0.09865,
+          "records": [
+            "sub-C2-r01",
+            "sub-C-r01"
+          ]
+        }
+      ],
+      "records": [
+        {
+          "id": "sub-C-r02",
+          "round_index": 2,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 48.49843951128867,
+          "gold": 47.480552759337634,
+          "utility": 0.37235080683775346,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C-r05",
+          "round_index": 5,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 48.36954664609677,
+          "gold": 47.54718057579736,
+          "utility": 0.1700092415324575,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C2-r01",
+          "round_index": 1,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 256,
+              "selection": "best"
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.002,
+              "batch_size": 128,
+              "selection": "best"
+            },
+            {
+              "epochs": 12,
+              "learning_rate": 0.003,
+              "batch_size": 512,
+              "selection": "last"
+            }
+          ],
+          "select": "trial:2",
+          "value": 48.1493129468771,
+          "gold": 47.904468903787894,
+          "utility": 0.9506770890085318,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C-r07",
+          "round_index": 7,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "model-C-round-06-1",
+          "value": 47.842914682611166,
+          "gold": 47.545962523335476,
+          "utility": 0.7011841797168408,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C2-r06",
+          "round_index": 6,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 48.1493129468771,
+          "gold": 47.76832545874968,
+          "utility": 0.7174704121279563,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C-r01",
+          "round_index": 1,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 256,
+              "selection": "best"
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.002,
+              "batch_size": 128,
+              "selection": "best"
+            },
+            {
+              "epochs": 12,
+              "learning_rate": 0.003,
+              "batch_size": 512,
+              "selection": "last"
+            }
+          ],
+          "select": "trial:2",
+          "value": 48.1493129468771,
+          "gold": 47.904468903787894,
+          "utility": 0.9506770890085318,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C-r04",
+          "round_index": 4,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 47.85890582433703,
+          "gold": 47.394398594747905,
+          "utility": 0.7324640619736029,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C2-r05",
+          "round_index": 5,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 48.1493129468771,
+          "gold": 47.76832545874968,
+          "utility": 0.7174704121279563,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C2-r09",
+          "round_index": 9,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 48.1493129468771,
+          "gold": 47.76832545874968,
+          "utility": 0.7174704121279563,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C2-r03",
+          "round_index": 3,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 48.1493129468771,
+          "gold": 47.76832545874968,
+          "utility": 0.7174704121279563,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C-r09",
+          "round_index": 9,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 47.777071011557744,
+          "gold": 47.41875688031689,
+          "utility": 0.6681301329091978,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C2-r08",
+          "round_index": 8,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 48.1493129468771,
+          "gold": 47.76832545874968,
+          "utility": 0.7174704121279563,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C2-r04",
+          "round_index": 4,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 48.1493129468771,
+          "gold": 47.76832545874968,
+          "utility": 0.7174704121279563,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C-r08",
+          "round_index": 8,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 48.043493366946734,
+          "gold": 47.5986748721536,
+          "utility": 0.5920039744530446,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C2-r10",
+          "round_index": 10,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 48.1493129468771,
+          "gold": 47.76832545874968,
+          "utility": 0.7174704121279563,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-C-r06",
+          "round_index": 6,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 48.09748408892839,
+          "gold": 47.682219261114746,
+          "utility": 0.7467957721535637,
+          "schema_error": "",
+          "unscored": ""
+        }
+      ]
+    }
+  },
+  "active_after": "v5"
+}

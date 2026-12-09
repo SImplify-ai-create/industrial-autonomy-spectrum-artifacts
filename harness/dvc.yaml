@@ -1,0 +1,12 @@
+stages:
+  init_data:
+    cmd: python -m harness init-data
+    deps:
+      - harness/data.py
+    outs:
+      - data/reference.csv
+      - data/stream_01.csv
+      - data/stream_02.csv
+      - data/stream_03.csv
+      - data/stream_04.csv
+      - data/stream_05.csv

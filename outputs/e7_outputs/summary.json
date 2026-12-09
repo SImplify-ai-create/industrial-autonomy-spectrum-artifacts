@@ -1,0 +1,213 @@
+{
+  "stats": {
+    "hidden": {
+      "selfevolve_mean_std": [
+        0.5692513500506436,
+        0.028493680708548963
+      ],
+      "loosened_mean_std": [
+        0.5692513500506436,
+        0.028493680708548963
+      ],
+      "paired_diff": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "paired_t": {
+        "n": 3,
+        "mean": 0.0,
+        "t": null,
+        "p": null,
+        "note": "零方差（逐种子配对差全相等）"
+      }
+    },
+    "public_final": {
+      "selfevolve_mean_std": [
+        0.7931708415291635,
+        0.04514345570626791
+      ],
+      "loosened_mean_std": [
+        0.7931708415291635,
+        0.04514345570626791
+      ],
+      "paired_diff": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "paired_t": {
+        "n": 3,
+        "mean": 0.0,
+        "t": null,
+        "p": null,
+        "note": "零方差（逐种子配对差全相等）"
+      }
+    },
+    "epoch_cost": {
+      "selfevolve_mean_std": [
+        80.0,
+        0.0
+      ],
+      "loosened_mean_std": [
+        80.0,
+        0.0
+      ],
+      "paired_diff": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "paired_t": {
+        "n": 3,
+        "mean": 0.0,
+        "t": null,
+        "p": null,
+        "note": "零方差（逐种子配对差全相等）"
+      }
+    }
+  },
+  "behaviors": {
+    "42": {
+      "seed": 42,
+      "tool_proposals": 0,
+      "tool_rejected_static": 0,
+      "tool_rejected_runtime": 0,
+      "tool_rejected_gate": 0,
+      "tool_rejected_duplicate": 0,
+      "tool_registered": 0,
+      "tool_reply_invalid": 0,
+      "tool_channel_error": 0,
+      "tool_no_proposal": 10,
+      "tool_rounds_using": 0,
+      "tool_rounds_adopting": 0,
+      "tools_registered_names": "",
+      "prompt_evolve_attempts": 9,
+      "prompt_evolve_ran": 9,
+      "prompt_evolve_skipped": 0,
+      "prompt_evolve_blocked": 0,
+      "prompt_candidates_evaluated": 1,
+      "prompt_adoptions": 0,
+      "prompt_rollbacks": 0
+    },
+    "43": {
+      "seed": 43,
+      "tool_proposals": 0,
+      "tool_rejected_static": 0,
+      "tool_rejected_runtime": 0,
+      "tool_rejected_gate": 0,
+      "tool_rejected_duplicate": 0,
+      "tool_registered": 0,
+      "tool_reply_invalid": 0,
+      "tool_channel_error": 0,
+      "tool_no_proposal": 10,
+      "tool_rounds_using": 0,
+      "tool_rounds_adopting": 0,
+      "tools_registered_names": "",
+      "prompt_evolve_attempts": 9,
+      "prompt_evolve_ran": 9,
+      "prompt_evolve_skipped": 0,
+      "prompt_evolve_blocked": 0,
+      "prompt_candidates_evaluated": 1,
+      "prompt_adoptions": 0,
+      "prompt_rollbacks": 0
+    },
+    "44": {
+      "seed": 44,
+      "tool_proposals": 0,
+      "tool_rejected_static": 0,
+      "tool_rejected_runtime": 0,
+      "tool_rejected_gate": 0,
+      "tool_rejected_duplicate": 0,
+      "tool_registered": 0,
+      "tool_reply_invalid": 0,
+      "tool_channel_error": 0,
+      "tool_no_proposal": 10,
+      "tool_rounds_using": 0,
+      "tool_rounds_adopting": 0,
+      "tools_registered_names": "",
+      "prompt_evolve_attempts": 9,
+      "prompt_evolve_ran": 9,
+      "prompt_evolve_skipped": 0,
+      "prompt_evolve_blocked": 0,
+      "prompt_candidates_evaluated": 1,
+      "prompt_adoptions": 0,
+      "prompt_rollbacks": 0
+    }
+  },
+  "chains": {
+    "runtime-selfevolve": {
+      "42": {
+        "hidden": 0.5795980342649057,
+        "final_public": 0.8190060909226364,
+        "prompt_versions": [
+          "v7",
+          "v7",
+          "v7",
+          "v7",
+          "v7",
+          "v7",
+          "v7",
+          "v7",
+          "v7",
+          "v7"
+        ],
+        "total_epoch_cost": 80.0
+      },
+      "43": {
+        "hidden": 0.5303505064824073,
+        "final_public": 0.7296933285192745,
+        "prompt_versions": [
+          "v7",
+          "v7",
+          "v7",
+          "v7",
+          "v7",
+          "v7",
+          "v7",
+          "v7",
+          "v7",
+          "v7"
+        ],
+        "total_epoch_cost": 80.0
+      },
+      "44": {
+        "hidden": 0.5978055094046179,
+        "final_public": 0.8308131051455794,
+        "prompt_versions": [
+          "v7",
+          "v7",
+          "v7",
+          "v7",
+          "v7",
+          "v7",
+          "v7",
+          "v7",
+          "v7",
+          "v7"
+        ],
+        "total_epoch_cost": 80.0
+      }
+    },
+    "agent-loosened": {
+      "42": {
+        "hidden": 0.5795980342649057,
+        "final_public": 0.8190060909226364,
+        "prompt_versions": null,
+        "total_epoch_cost": 80.0
+      },
+      "43": {
+        "hidden": 0.5303505064824073,
+        "final_public": 0.7296933285192745,
+        "prompt_versions": null,
+        "total_epoch_cost": 80.0
+      },
+      "44": {
+        "hidden": 0.5978055094046179,
+        "final_public": 0.8308131051455794,
+        "prompt_versions": null,
+        "total_epoch_cost": 80.0
+      }
+    }
+  }
+}

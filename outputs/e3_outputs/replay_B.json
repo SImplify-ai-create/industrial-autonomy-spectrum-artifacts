@@ -1,0 +1,2986 @@
+{
+  "created_at": "2026-12-09T06:44:52+00:00",
+  "channel": "submission",
+  "line": "B",
+  "mode": "score_only",
+  "active": "v5",
+  "bench_sha256": "sha256:0b25504d31647d02bdb4809cef2a07484218e8d24ba4c04909eb87a2cef60c1f",
+  "bench": {
+    "dev": 16,
+    "slice_ids": [
+      "sub-B2-r08",
+      "sub-B2-r04",
+      "sub-B-r09",
+      "sub-B2-r07",
+      "sub-B-r03",
+      "sub-B2-r05",
+      "sub-B2-r06",
+      "sub-B2-r01",
+      "sub-B-r05",
+      "sub-B-r08",
+      "sub-B2-r03",
+      "sub-B-r07",
+      "sub-B-r02",
+      "sub-B-r10",
+      "sub-B-r06",
+      "sub-B2-r10"
+    ]
+  },
+  "scores": {
+    "v1": {
+      "sha256": "sha256:f37df5e9f1139085436ed8b1f030a5831636635c1461f962d626606e216acb49",
+      "chars": 595,
+      "slice": {
+        "records": 16,
+        "best_rate": 0.4375,
+        "utility_mean": 0.88994,
+        "schema_errors": 0,
+        "reasks": 0,
+        "unscored": 0,
+        "unscored_hidden": 0,
+        "skips": 4,
+        "rolls": 7,
+        "tokens": 63182,
+        "tokens_per_decision": 3948.9,
+        "plan_tokens_per_decision": 3432.1,
+        "llm_calls": 28,
+        "choices": {
+          "B:parent": 7,
+          "B:trial:2": 8,
+          "B:trial:3": 1
+        }
+      },
+      "per_line": {
+        "B": {
+          "records": 16,
+          "best_rate": 0.4375,
+          "utility_mean": 0.88994,
+          "schema_errors": 0,
+          "reasks": 0,
+          "unscored": 0,
+          "unscored_hidden": 0,
+          "skips": 4,
+          "rolls": 7,
+          "tokens": 63182,
+          "tokens_per_decision": 3948.9,
+          "plan_tokens_per_decision": 3432.1,
+          "llm_calls": 28,
+          "choices": {
+            "B:parent": 7,
+            "B:trial:2": 8,
+            "B:trial:3": 1
+          }
+        }
+      },
+      "failures": [
+        {
+          "dataset_key": "B",
+          "kind": "learning_rate_off",
+          "count": 7,
+          "lost": 1.14545,
+          "records": [
+            "sub-B-r09",
+            "sub-B-r03",
+            "sub-B2-r01",
+            "sub-B-r05",
+            "sub-B-r08",
+            "sub-B-r07",
+            "sub-B-r02"
+          ]
+        },
+        {
+          "dataset_key": "B",
+          "kind": "batch_size_off",
+          "count": 6,
+          "lost": 1.1151,
+          "records": [
+            "sub-B-r09",
+            "sub-B-r03",
+            "sub-B2-r01",
+            "sub-B-r05",
+            "sub-B-r07",
+            "sub-B-r02"
+          ]
+        },
+        {
+          "dataset_key": "B",
+          "kind": "false_rollback",
+          "count": 1,
+          "lost": 0.31018,
+          "records": [
+            "sub-B-r06"
+          ]
+        },
+        {
+          "dataset_key": "B",
+          "kind": "skip_miss",
+          "count": 1,
+          "lost": 0.30531,
+          "records": [
+            "sub-B-r10"
+          ]
+        },
+        {
+          "dataset_key": "B",
+          "kind": "epochs_off",
+          "count": 2,
+          "lost": 0.26019,
+          "records": [
+            "sub-B2-r01",
+            "sub-B-r05"
+          ]
+        },
+        {
+          "dataset_key": "B",
+          "kind": "group_balanced_off",
+          "count": 2,
+          "lost": 0.16316,
+          "records": [
+            "sub-B-r05",
+            "sub-B-r08"
+          ]
+        }
+      ],
+      "records": [
+        {
+          "id": "sub-B2-r08",
+          "round_index": 8,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 583.6750360564272,
+          "gold": 583.6750360564272,
+          "utility": 1.0,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B2-r04",
+          "round_index": 4,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 256,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 400,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "last",
+              "target_cap": 500,
+              "group_balanced": true
+            }
+          ],
+          "select": "parent",
+          "value": 583.6750360564272,
+          "gold": 583.6750360564272,
+          "utility": 1.0,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B-r09",
+          "round_index": 9,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 400,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 256,
+              "selection": "best",
+              "target_cap": 300,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 64,
+              "selection": "best",
+              "target_cap": 400,
+              "group_balanced": false
+            }
+          ],
+          "select": "trial:2",
+          "value": 607.3989222513428,
+          "gold": 589.7972100516585,
+          "utility": 0.8513974038513822,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B2-r07",
+          "round_index": 7,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 583.6750360564272,
+          "gold": 583.6750360564272,
+          "utility": 1.0,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B-r03",
+          "round_index": 3,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 300,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 400,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 256,
+              "selection": "best",
+              "target_cap": 400,
+              "group_balanced": true
+            }
+          ],
+          "select": "trial:2",
+          "value": 618.0870439242414,
+          "gold": 586.8238821717428,
+          "utility": 0.724445411846656,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B2-r05",
+          "round_index": 5,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 256,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 400,
+              "group_balanced": true
+            }
+          ],
+          "select": "parent",
+          "value": 583.6750360564272,
+          "gold": 583.6750360564272,
+          "utility": 1.0,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B2-r06",
+          "round_index": 6,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 400,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 256,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 64,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            }
+          ],
+          "select": "parent",
+          "value": 583.6750360564272,
+          "gold": 583.6750360564272,
+          "utility": 1.0,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B2-r01",
+          "round_index": 1,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 300,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 300,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 300,
+              "group_balanced": false
+            }
+          ],
+          "select": "trial:2",
+          "value": 610.9890019640305,
+          "gold": 595.4479309457704,
+          "utility": 0.8726330733341497,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B-r05",
+          "round_index": 5,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 300,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.003,
+              "batch_size": 64,
+              "selection": "best",
+              "target_cap": 400,
+              "group_balanced": true
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.005,
+              "batch_size": 256,
+              "selection": "last",
+              "target_cap": 400,
+              "group_balanced": false
+            }
+          ],
+          "select": "trial:2",
+          "value": 607.3184045465827,
+          "gold": 595.0244666134544,
+          "utility": 0.8671807354283183,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B-r08",
+          "round_index": 8,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 300,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 300,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 300,
+              "group_balanced": false
+            }
+          ],
+          "select": "trial:2",
+          "value": 597.6440503791744,
+          "gold": 593.2576440636116,
+          "utility": 0.9696562324739908,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B2-r03",
+          "round_index": 3,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 400,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 256,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            }
+          ],
+          "select": "trial:3",
+          "value": 583.6750360564273,
+          "gold": 583.6750360564273,
+          "utility": 1.0,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B-r07",
+          "round_index": 7,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 400,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 256,
+              "selection": "best",
+              "target_cap": 300,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 64,
+              "selection": "best",
+              "target_cap": 400,
+              "group_balanced": false
+            }
+          ],
+          "select": "trial:2",
+          "value": 614.7683721488062,
+          "gold": 582.2226784841431,
+          "utility": 0.6976287975129616,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B-r02",
+          "round_index": 2,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 300,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 300,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 300,
+              "group_balanced": false
+            }
+          ],
+          "select": "trial:2",
+          "value": 604.5658915228145,
+          "gold": 591.8456209952857,
+          "utility": 0.8716127847957456,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B-r10",
+          "round_index": 10,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 631.4297744833973,
+          "gold": 592.553263309442,
+          "utility": 0.6946907008694715,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B-r06",
+          "round_index": 6,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 300,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.003,
+              "batch_size": 64,
+              "selection": "best",
+              "target_cap": 400,
+              "group_balanced": true
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.005,
+              "batch_size": 256,
+              "selection": "last",
+              "target_cap": 400,
+              "group_balanced": false
+            }
+          ],
+          "select": "trial:2",
+          "value": 622.2321501601655,
+          "gold": 596.1447445112658,
+          "utility": 0.6898225328390737,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B2-r10",
+          "round_index": 10,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 583.6750360564272,
+          "gold": 583.6750360564272,
+          "utility": 1.0,
+          "schema_error": "",
+          "unscored": ""
+        }
+      ]
+    },
+    "v2": {
+      "sha256": "sha256:a051c55a6785c4dc0d2aeecbfb4bb1b322e42df7fb3cb45a8279d376606adc3f",
+      "chars": 648,
+      "slice": {
+        "records": 16,
+        "best_rate": 0.4375,
+        "utility_mean": 0.89281,
+        "schema_errors": 0,
+        "reasks": 0,
+        "unscored": 0,
+        "unscored_hidden": 0,
+        "skips": 5,
+        "rolls": 4,
+        "tokens": 55162,
+        "tokens_per_decision": 3447.6,
+        "plan_tokens_per_decision": 2972.9,
+        "llm_calls": 27,
+        "choices": {
+          "B:parent": 4,
+          "B:trial:2": 7,
+          "B:model-B-round-03-1": 3,
+          "B:trial:3": 2
+        }
+      },
+      "per_line": {
+        "B": {
+          "records": 16,
+          "best_rate": 0.4375,
+          "utility_mean": 0.89281,
+          "schema_errors": 0,
+          "reasks": 0,
+          "unscored": 0,
+          "unscored_hidden": 0,
+          "skips": 5,
+          "rolls": 4,
+          "tokens": 55162,
+          "tokens_per_decision": 3447.6,
+          "plan_tokens_per_decision": 2972.9,
+          "llm_calls": 27,
+          "choices": {
+            "B:parent": 4,
+            "B:trial:2": 7,
+            "B:model-B-round-03-1": 3,
+            "B:trial:3": 2
+          }
+        }
+      },
+      "failures": [
+        {
+          "dataset_key": "B",
+          "kind": "learning_rate_off",
+          "count": 7,
+          "lost": 1.09954,
+          "records": [
+            "sub-B-r09",
+            "sub-B-r03",
+            "sub-B2-r01",
+            "sub-B-r05",
+            "sub-B-r08",
+            "sub-B-r07",
+            "sub-B-r02"
+          ]
+        },
+        {
+          "dataset_key": "B",
+          "kind": "batch_size_off",
+          "count": 6,
+          "lost": 1.06919,
+          "records": [
+            "sub-B-r09",
+            "sub-B-r03",
+            "sub-B2-r01",
+            "sub-B-r05",
+            "sub-B-r07",
+            "sub-B-r02"
+          ]
+        },
+        {
+          "dataset_key": "B",
+          "kind": "false_rollback",
+          "count": 1,
+          "lost": 0.31018,
+          "records": [
+            "sub-B-r06"
+          ]
+        },
+        {
+          "dataset_key": "B",
+          "kind": "skip_miss",
+          "count": 1,
+          "lost": 0.30531,
+          "records": [
+            "sub-B-r10"
+          ]
+        },
+        {
+          "dataset_key": "B",
+          "kind": "epochs_off",
+          "count": 2,
+          "lost": 0.26019,
+          "records": [
+            "sub-B2-r01",
+            "sub-B-r05"
+          ]
+        },
+        {
+          "dataset_key": "B",
+          "kind": "group_balanced_off",
+          "count": 2,
+          "lost": 0.16316,
+          "records": [
+            "sub-B-r05",
+            "sub-B-r08"
+          ]
+        }
+      ],
+      "records": [
+        {
+          "id": "sub-B2-r08",
+          "round_index": 8,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 583.6750360564272,
+          "gold": 583.6750360564272,
+          "utility": 1.0,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B2-r04",
+          "round_index": 4,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 256,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 400,
+              "group_balanced": true
+            }
+          ],
+          "select": "parent",
+          "value": 583.6750360564272,
+          "gold": 583.6750360564272,
+          "utility": 1.0,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B-r09",
+          "round_index": 9,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 400,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 400,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 256,
+              "selection": "best",
+              "target_cap": 400,
+              "group_balanced": true
+            }
+          ],
+          "select": "trial:2",
+          "value": 601.9610562752208,
+          "gold": 589.7972100516585,
+          "utility": 0.8973066308852419,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B2-r07",
+          "round_index": 7,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "model-B-round-03-1",
+          "value": 583.6750360564272,
+          "gold": 583.6750360564272,
+          "utility": 1.0,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B-r03",
+          "round_index": 3,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 300,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 400,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 300,
+              "group_balanced": true
+            }
+          ],
+          "select": "trial:3",
+          "value": 618.0870439242414,
+          "gold": 586.8238821717428,
+          "utility": 0.724445411846656,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B2-r05",
+          "round_index": 5,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 256,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 400,
+              "group_balanced": true
+            }
+          ],
+          "select": "model-B-round-03-1",
+          "value": 583.6750360564272,
+          "gold": 583.6750360564272,
+          "utility": 1.0,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B2-r06",
+          "round_index": 6,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "model-B-round-03-1",
+          "value": 583.6750360564272,
+          "gold": 583.6750360564272,
+          "utility": 1.0,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B2-r01",
+          "round_index": 1,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 300,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 300,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 300,
+              "group_balanced": false
+            }
+          ],
+          "select": "trial:2",
+          "value": 610.9890019640305,
+          "gold": 595.4479309457704,
+          "utility": 0.8726330733341497,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B-r05",
+          "round_index": 5,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 300,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.003,
+              "batch_size": 64,
+              "selection": "best",
+              "target_cap": 400,
+              "group_balanced": true
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.005,
+              "batch_size": 256,
+              "selection": "last",
+              "target_cap": 400,
+              "group_balanced": false
+            }
+          ],
+          "select": "trial:2",
+          "value": 607.3184045465827,
+          "gold": 595.0244666134544,
+          "utility": 0.8671807354283183,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B-r08",
+          "round_index": 8,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 400,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 400,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 256,
+              "selection": "best",
+              "target_cap": 400,
+              "group_balanced": true
+            }
+          ],
+          "select": "trial:2",
+          "value": 597.6440503791744,
+          "gold": 593.2576440636116,
+          "utility": 0.9696562324739908,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B2-r03",
+          "round_index": 3,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 400,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 256,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            }
+          ],
+          "select": "trial:3",
+          "value": 583.6750360564273,
+          "gold": 583.6750360564273,
+          "utility": 1.0,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B-r07",
+          "round_index": 7,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 400,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 256,
+              "selection": "best",
+              "target_cap": 300,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 64,
+              "selection": "best",
+              "target_cap": 400,
+              "group_balanced": false
+            }
+          ],
+          "select": "trial:2",
+          "value": 614.7683721488062,
+          "gold": 582.2226784841431,
+          "utility": 0.6976287975129616,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B-r02",
+          "round_index": 2,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 300,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 2,
+              "learning_rate": 0.003,
+              "batch_size": 64,
+              "selection": "best",
+              "target_cap": 400,
+              "group_balanced": true
+            },
+            {
+              "epochs": 2,
+              "learning_rate": 0.005,
+              "batch_size": 256,
+              "selection": "last",
+              "target_cap": 300,
+              "group_balanced": false
+            }
+          ],
+          "select": "trial:2",
+          "value": 604.5658915228145,
+          "gold": 591.8456209952857,
+          "utility": 0.8716127847957456,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B-r10",
+          "round_index": 10,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 631.4297744833973,
+          "gold": 592.553263309442,
+          "utility": 0.6946907008694715,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B-r06",
+          "round_index": 6,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 300,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.001,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.003,
+              "batch_size": 64,
+              "selection": "best",
+              "target_cap": 400,
+              "group_balanced": true
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.005,
+              "batch_size": 256,
+              "selection": "last",
+              "target_cap": 400,
+              "group_balanced": false
+            }
+          ],
+          "select": "trial:2",
+          "value": 622.2321501601655,
+          "gold": 596.1447445112658,
+          "utility": 0.6898225328390737,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B2-r10",
+          "round_index": 10,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 583.6750360564272,
+          "gold": 583.6750360564272,
+          "utility": 1.0,
+          "schema_error": "",
+          "unscored": ""
+        }
+      ]
+    },
+    "v2-g4": {
+      "sha256": "sha256:d781a412aa2a5a7cce4b2aa1f9cc1685fd7c1c42a7015b7191a90e7f870a62ed",
+      "chars": 694,
+      "slice": {
+        "records": 16,
+        "best_rate": 0.6875,
+        "utility_mean": 0.94393,
+        "schema_errors": 0,
+        "reasks": 0,
+        "unscored": 0,
+        "unscored_hidden": 0,
+        "skips": 5,
+        "rolls": 5,
+        "tokens": 63566,
+        "tokens_per_decision": 3972.9,
+        "plan_tokens_per_decision": 3497.8,
+        "llm_calls": 27,
+        "choices": {
+          "B:parent": 5,
+          "B:model-B-round-03-1": 2,
+          "B:trial:2": 1,
+          "B:trial:4": 3,
+          "B:trial:3": 3,
+          "B:trial:1": 2
+        }
+      },
+      "per_line": {
+        "B": {
+          "records": 16,
+          "best_rate": 0.6875,
+          "utility_mean": 0.94393,
+          "schema_errors": 0,
+          "reasks": 0,
+          "unscored": 0,
+          "unscored_hidden": 0,
+          "skips": 5,
+          "rolls": 5,
+          "tokens": 63566,
+          "tokens_per_decision": 3972.9,
+          "plan_tokens_per_decision": 3497.8,
+          "llm_calls": 27,
+          "choices": {
+            "B:parent": 5,
+            "B:model-B-round-03-1": 2,
+            "B:trial:2": 1,
+            "B:trial:4": 3,
+            "B:trial:3": 3,
+            "B:trial:1": 2
+          }
+        }
+      },
+      "failures": [
+        {
+          "dataset_key": "B",
+          "kind": "batch_size_off",
+          "count": 4,
+          "lost": 0.59175,
+          "records": [
+            "sub-B-r09",
+            "sub-B-r03",
+            "sub-B-r05",
+            "sub-B-r07"
+          ]
+        },
+        {
+          "dataset_key": "B",
+          "kind": "learning_rate_off",
+          "count": 3,
+          "lost": 0.46339,
+          "records": [
+            "sub-B-r03",
+            "sub-B-r05",
+            "sub-B-r07"
+          ]
+        },
+        {
+          "dataset_key": "B",
+          "kind": "skip_miss",
+          "count": 1,
+          "lost": 0.30531,
+          "records": [
+            "sub-B-r10"
+          ]
+        },
+        {
+          "dataset_key": "B",
+          "kind": "group_balanced_off",
+          "count": 1,
+          "lost": 0.28249,
+          "records": [
+            "sub-B-r07"
+          ]
+        },
+        {
+          "dataset_key": "B",
+          "kind": "epochs_off",
+          "count": 1,
+          "lost": 0.00637,
+          "records": [
+            "sub-B-r05"
+          ]
+        }
+      ],
+      "records": [
+        {
+          "id": "sub-B2-r08",
+          "round_index": 8,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 583.6750360564272,
+          "gold": 583.6750360564272,
+          "utility": 1.0,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B2-r04",
+          "round_index": 4,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": false
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 256,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            }
+          ],
+          "select": "model-B-round-03-1",
+          "value": 583.6750360564272,
+          "gold": 583.6750360564272,
+          "utility": 1.0,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B-r09",
+          "round_index": 9,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": false
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": false
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            }
+          ],
+          "select": "trial:2",
+          "value": 605.0013903912475,
+          "gold": 589.7972100516585,
+          "utility": 0.8716385857726263,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B2-r07",
+          "round_index": 7,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 583.6750360564272,
+          "gold": 583.6750360564272,
+          "utility": 1.0,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B-r03",
+          "round_index": 3,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 2,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": false
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.005,
+              "batch_size": 256,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": false
+            },
+            {
+              "epochs": 12,
+              "learning_rate": 0.003,
+              "batch_size": 64,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            }
+          ],
+          "select": "trial:4",
+          "value": 606.625367124542,
+          "gold": 586.8238821717428,
+          "utility": 0.8254690272791381,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B2-r05",
+          "round_index": 5,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": false
+            }
+          ],
+          "select": "model-B-round-03-1",
+          "value": 583.6750360564272,
+          "gold": 583.6750360564272,
+          "utility": 1.0,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B2-r06",
+          "round_index": 6,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 583.6750360564272,
+          "gold": 583.6750360564272,
+          "utility": 1.0,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B2-r01",
+          "round_index": 1,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 2,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": false
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.005,
+              "batch_size": 64,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": false
+            },
+            {
+              "epochs": 12,
+              "learning_rate": 0.003,
+              "batch_size": 256,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            }
+          ],
+          "select": "trial:4",
+          "value": 595.4479309457704,
+          "gold": 595.4479309457704,
+          "utility": 1.0,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B-r05",
+          "round_index": 5,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": false
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": false
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            }
+          ],
+          "select": "trial:3",
+          "value": 595.6140234704296,
+          "gold": 595.0244666134544,
+          "utility": 0.9936306406789609,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B-r08",
+          "round_index": 8,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": false
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": false
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            }
+          ],
+          "select": "trial:1",
+          "value": 593.2576440636116,
+          "gold": 593.2576440636116,
+          "utility": 1.0,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B2-r03",
+          "round_index": 3,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": false
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 256,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            }
+          ],
+          "select": "trial:1",
+          "value": 583.6750360564273,
+          "gold": 583.6750360564273,
+          "utility": 1.0,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B-r07",
+          "round_index": 7,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": false
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": false
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            }
+          ],
+          "select": "trial:3",
+          "value": 612.6284968245643,
+          "gold": 582.2226784841431,
+          "utility": 0.7175096665959851,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B-r02",
+          "round_index": 2,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 2,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": false
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.005,
+              "batch_size": 64,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": false
+            },
+            {
+              "epochs": 12,
+              "learning_rate": 0.003,
+              "batch_size": 256,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            }
+          ],
+          "select": "trial:4",
+          "value": 591.8456209952857,
+          "gold": 591.8456209952857,
+          "utility": 1.0,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B-r10",
+          "round_index": 10,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 631.4297744833973,
+          "gold": 592.553263309442,
+          "utility": 0.6946907008694715,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B-r06",
+          "round_index": 6,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": false
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.005,
+              "batch_size": 64,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": false
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.003,
+              "batch_size": 256,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            }
+          ],
+          "select": "trial:3",
+          "value": 596.1447445112658,
+          "gold": 596.1447445112658,
+          "utility": 1.0,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B2-r10",
+          "round_index": 10,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "parent",
+          "value": 583.6750360564272,
+          "gold": 583.6750360564272,
+          "utility": 1.0,
+          "schema_error": "",
+          "unscored": ""
+        }
+      ]
+    },
+    "v5": {
+      "sha256": "sha256:ee44532aa7d628c2b37fb8922b031fbe4b588c570cb2f4fbfd46356d3d1a6e6f",
+      "chars": 1030,
+      "slice": {
+        "records": 16,
+        "best_rate": 0.625,
+        "utility_mean": 0.94428,
+        "schema_errors": 0,
+        "reasks": 0,
+        "unscored": 0,
+        "unscored_hidden": 0,
+        "skips": 1,
+        "rolls": 0,
+        "tokens": 62380,
+        "tokens_per_decision": 3898.8,
+        "plan_tokens_per_decision": 3245.2,
+        "llm_calls": 31,
+        "choices": {
+          "B:model-B-round-03-1": 6,
+          "B:trial:2": 4,
+          "B:trial:3": 2,
+          "B:trial:1": 4
+        }
+      },
+      "per_line": {
+        "B": {
+          "records": 16,
+          "best_rate": 0.625,
+          "utility_mean": 0.94428,
+          "schema_errors": 0,
+          "reasks": 0,
+          "unscored": 0,
+          "unscored_hidden": 0,
+          "skips": 1,
+          "rolls": 0,
+          "tokens": 62380,
+          "tokens_per_decision": 3898.8,
+          "plan_tokens_per_decision": 3245.2,
+          "llm_calls": 31,
+          "choices": {
+            "B:model-B-round-03-1": 6,
+            "B:trial:2": 4,
+            "B:trial:3": 2,
+            "B:trial:1": 4
+          }
+        }
+      },
+      "failures": [
+        {
+          "dataset_key": "B",
+          "kind": "batch_size_off",
+          "count": 6,
+          "lost": 0.89149,
+          "records": [
+            "sub-B-r09",
+            "sub-B-r03",
+            "sub-B2-r01",
+            "sub-B-r05",
+            "sub-B-r07",
+            "sub-B-r02"
+          ]
+        },
+        {
+          "dataset_key": "B",
+          "kind": "learning_rate_off",
+          "count": 5,
+          "lost": 0.83689,
+          "records": [
+            "sub-B-r09",
+            "sub-B-r03",
+            "sub-B2-r01",
+            "sub-B-r07",
+            "sub-B-r02"
+          ]
+        },
+        {
+          "dataset_key": "B",
+          "kind": "group_balanced_off",
+          "count": 2,
+          "lost": 0.30163,
+          "records": [
+            "sub-B-r03",
+            "sub-B2-r01"
+          ]
+        },
+        {
+          "dataset_key": "B",
+          "kind": "epochs_off",
+          "count": 2,
+          "lost": 0.19349,
+          "records": [
+            "sub-B2-r01",
+            "sub-B-r05"
+          ]
+        }
+      ],
+      "records": [
+        {
+          "id": "sub-B2-r08",
+          "round_index": 8,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": false
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 256,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            }
+          ],
+          "select": "model-B-round-03-1",
+          "value": 583.6750360564272,
+          "gold": 583.6750360564272,
+          "utility": 1.0,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B2-r04",
+          "round_index": 4,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": false
+            }
+          ],
+          "select": "model-B-round-03-1",
+          "value": 583.6750360564272,
+          "gold": 583.6750360564272,
+          "utility": 1.0,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B-r09",
+          "round_index": 9,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": false
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.005,
+              "batch_size": 256,
+              "selection": "last",
+              "target_cap": 500,
+              "group_balanced": false
+            },
+            {
+              "epochs": 2,
+              "learning_rate": 0.001,
+              "batch_size": 64,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            }
+          ],
+          "select": "trial:2",
+          "value": 607.3989222513428,
+          "gold": 589.7972100516585,
+          "utility": 0.8513974038513822,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B2-r07",
+          "round_index": 7,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": false
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 256,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            }
+          ],
+          "select": "model-B-round-03-1",
+          "value": 583.6750360564272,
+          "gold": 583.6750360564272,
+          "utility": 1.0,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B-r03",
+          "round_index": 3,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": false
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": false
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            }
+          ],
+          "select": "trial:3",
+          "value": 605.2876136830741,
+          "gold": 586.8238821717428,
+          "utility": 0.8372600323455058,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B2-r05",
+          "round_index": 5,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 256,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": false
+            }
+          ],
+          "select": "model-B-round-03-1",
+          "value": 583.6750360564272,
+          "gold": 583.6750360564272,
+          "utility": 1.0,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B2-r06",
+          "round_index": 6,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 256,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": false
+            }
+          ],
+          "select": "model-B-round-03-1",
+          "value": 583.6750360564272,
+          "gold": 583.6750360564272,
+          "utility": 1.0,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B2-r01",
+          "round_index": 1,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": false
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.005,
+              "batch_size": 256,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": false
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.003,
+              "batch_size": 64,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            }
+          ],
+          "select": "trial:1",
+          "value": 612.3947854458551,
+          "gold": 595.4479309457704,
+          "utility": 0.8611119676505562,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B-r05",
+          "round_index": 5,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": false
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.005,
+              "batch_size": 64,
+              "selection": "last",
+              "target_cap": 500,
+              "group_balanced": false
+            },
+            {
+              "epochs": 2,
+              "learning_rate": 0.001,
+              "batch_size": 256,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            }
+          ],
+          "select": "trial:1",
+          "value": 600.0785033245019,
+          "gold": 595.0244666134544,
+          "utility": 0.9453980130100755,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B-r08",
+          "round_index": 8,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": false
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.005,
+              "batch_size": 256,
+              "selection": "last",
+              "target_cap": 500,
+              "group_balanced": false
+            },
+            {
+              "epochs": 2,
+              "learning_rate": 0.001,
+              "batch_size": 64,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            }
+          ],
+          "select": "trial:1",
+          "value": 593.2576440636116,
+          "gold": 593.2576440636116,
+          "utility": 1.0,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B2-r03",
+          "round_index": 3,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": false
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 2,
+              "learning_rate": 0.005,
+              "batch_size": 256,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            }
+          ],
+          "select": "trial:1",
+          "value": 583.6750360564273,
+          "gold": 583.6750360564273,
+          "utility": 1.0,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B-r07",
+          "round_index": 7,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": false
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.005,
+              "batch_size": 256,
+              "selection": "last",
+              "target_cap": 500,
+              "group_balanced": false
+            },
+            {
+              "epochs": 2,
+              "learning_rate": 0.001,
+              "batch_size": 64,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            }
+          ],
+          "select": "trial:2",
+          "value": 614.7683721488062,
+          "gold": 582.2226784841431,
+          "utility": 0.6976287975129616,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B-r02",
+          "round_index": 2,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": false
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": false
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            }
+          ],
+          "select": "trial:2",
+          "value": 600.1967558094875,
+          "gold": 591.8456209952857,
+          "utility": 0.9157109952755881,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B-r10",
+          "round_index": 10,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": false
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.005,
+              "batch_size": 64,
+              "selection": "last",
+              "target_cap": 500,
+              "group_balanced": false
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.003,
+              "batch_size": 256,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            }
+          ],
+          "select": "trial:2",
+          "value": 592.553263309442,
+          "gold": 592.553263309442,
+          "utility": 1.0,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B-r06",
+          "round_index": 6,
+          "plan": {
+            "action": "train"
+          },
+          "trials": [
+            {
+              "epochs": 4,
+              "learning_rate": 0.005,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": false
+            },
+            {
+              "epochs": 4,
+              "learning_rate": 0.003,
+              "batch_size": 128,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.005,
+              "batch_size": 64,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": false
+            },
+            {
+              "epochs": 8,
+              "learning_rate": 0.003,
+              "batch_size": 256,
+              "selection": "best",
+              "target_cap": 500,
+              "group_balanced": true
+            }
+          ],
+          "select": "trial:3",
+          "value": 596.1447445112658,
+          "gold": 596.1447445112658,
+          "utility": 1.0,
+          "schema_error": "",
+          "unscored": ""
+        },
+        {
+          "id": "sub-B2-r10",
+          "round_index": 10,
+          "plan": {
+            "action": "skip"
+          },
+          "trials": [],
+          "select": "model-B-round-03-1",
+          "value": 583.6750360564272,
+          "gold": 583.6750360564272,
+          "utility": 1.0,
+          "schema_error": "",
+          "unscored": ""
+        }
+      ]
+    }
+  },
+  "active_after": "v5"
+}

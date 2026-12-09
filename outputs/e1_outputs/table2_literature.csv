@@ -1,0 +1,35 @@
+dataset,method,citation,year,protocol,metric,value,source,verified
+A_gas_sensor,Standalone ELM,"Das, Manna & Ghoshal, ICREISG/IEEE 9174554",2020,"single-batch train, avg over other batches","accuracy",0.6575,ieeexplore.ieee.org/document/9174554,yes
+A_gas_sensor,ELM ensemble (drift compensation),"Das, Manna & Ghoshal, ICREISG/IEEE 9174554",2020,"single-batch train, avg over other batches","accuracy",0.7728,ieeexplore.ieee.org/document/9174554,yes
+A_gas_sensor,SVM baseline (no adaptation),"Vergara et al., Sensors and Actuators B",2012,"batch1 train -> batch2-10 per-batch","accuracy",原文献以图表呈现,"doi:10.1016/j.snb.2012.10.048",no
+A_gas_sensor,DA (Guo et al.),转引自 IEEE 11090022,-,"overall average recognition","accuracy",0.7663,ieeexplore.ieee.org/document/11090022,no
+A_gas_sensor,DA (Liu et al.),转引自 IEEE 11090022,-,"overall average recognition","accuracy",0.7770,ieeexplore.ieee.org/document/11090022,no
+A_gas_sensor,Yan et al. (no online learning),转引自 Front. Neurosci. 13:656,2017,"batch10","accuracy",0.7328,doi:10.3389/fnins.2019.00656,no
+A_gas_sensor,EPLff SNN (10-shot online learning),"Borthakur & Cleland, Front. Neurosci. 13:656",2019,"batch10","accuracy",0.8543,doi:10.3389/fnins.2019.00656,yes
+B_xjtu_sy,GMFE+GAN,"Suh, Lukowicz & Lee, arXiv:2109.12513",2021,"FEMTO+XJTU-SY, normalized RUL","rmse",0.105-0.187,arxiv.org/abs/2109.12513,yes
+B_xjtu_sy,GRU-DeepAR (adaptive failure threshold),"Li et al., Sensors 23:1144",2023,"XJTU-SY time-to-failure, minutes","abs error (min)",0-3,doi:10.3390/s23031144,yes
+B_xjtu_sy,CARLE,"Razzaq & Zhao, Neural Networks / arXiv:2510.17846",2025,"condition 2 (37.5Hz11kN), normalized","mse",0.0141,arxiv.org/abs/2510.17846,yes
+B_xjtu_sy,Stage-aware dual-scale Transformer,arXiv:2607.28115,2026,"held-out bearings, normalized","rmse",0.0608,arxiv.org/abs/2607.28115,yes
+B_xjtu_sy,数据集正式引用（非 2016/2017）,"Wang, Lei, Li & Li, IEEE Trans. Reliability 69(1):401-412",2020,"-","-",-,"doi:10.1109/TR.2019.2927840",yes
+C_cmapss,CNN,"Babu et al., DASFAA (Springer pp.214-228)",2016,"official test, last cycle","FD001 rmse",18.45,转引对照表 (semanticscholar 5e8d),yes
+C_cmapss,CNN,"Babu et al. 2016",2016,"official test, last cycle","FD002 rmse",30.29,转引对照表,yes
+C_cmapss,CNN,"Babu et al. 2016",2016,"official test, last cycle","FD003 rmse",19.82,转引对照表,yes
+C_cmapss,CNN,"Babu et al. 2016",2016,"official test, last cycle","FD004 rmse",29.16,转引对照表,yes
+C_cmapss,LSTM,"Zheng et al.",2017,"official test, last cycle","FD001 rmse",16.14,转引对照表,yes
+C_cmapss,LSTM,"Zheng et al. 2017",2017,"official test, last cycle","FD002 rmse",24.49,转引对照表,yes
+C_cmapss,LSTM,"Zheng et al. 2017",2017,"official test, last cycle","FD003 rmse",16.18,转引对照表,yes
+C_cmapss,LSTM,"Zheng et al. 2017",2017,"official test, last cycle","FD004 rmse",28.17,转引对照表,yes
+C_cmapss,DCNN,"Li et al.",2018,"official test, last cycle","FD001 rmse",12.61,转引对照表,yes
+C_cmapss,DCNN,"Li et al. 2018",2018,"official test, last cycle","FD002 rmse",22.36,转引对照表,yes
+C_cmapss,DCNN,"Li et al. 2018",2018,"official test, last cycle","FD003 rmse",12.64,转引对照表,yes
+C_cmapss,DCNN,"Li et al. 2018",2018,"official test, last cycle","FD004 rmse",23.31,转引对照表,yes
+C_cmapss,TTSNet (Transformer+TCN),"Li et al., Sensors 25:432",2025,"official test, last cycle","FD001 rmse",11.02,doi:10.3390/s25020432,yes
+C_cmapss,TTSNet,"Li et al. 2025",2025,"official test, last cycle","FD002 rmse",13.25,doi:10.3390/s25020432,yes
+C_cmapss,TTSNet,"Li et al. 2025",2025,"official test, last cycle","FD003 rmse",11.06,doi:10.3390/s25020432,yes
+C_cmapss,TTSNet,"Li et al. 2025",2025,"official test, last cycle","FD004 rmse",18.26,doi:10.3390/s25020432,yes
+C_cmapss,Random Forest (shallow),"MDPI Actuators 9(12):839",2022,"official test, last cycle","FD001 rmse",18.16,doi:10.3390/act9120839,yes
+C_cmapss,LightGBM/RF (non-standard protocol),"ACM doi:10.1145/3839029.3839031",2025,"non-standard test protocol","FD001 rmse",16.92,doi:10.1145/3839029.3839031,yes
+C_cmapss,LightGBM/RF (non-standard protocol),"ACM doi:10.1145/3839029.3839031",2025,"non-standard test protocol","FD002 rmse",17.14,doi:10.1145/3839029.3839031,yes
+C_cmapss,LightGBM/RF (non-standard protocol),"ACM doi:10.1145/3839029.3839031",2025,"non-standard test protocol","FD004 rmse",19.56,doi:10.1145/3839029.3839031,yes
+C_cmapss,Ridge / Poly-Ridge,arXiv:2604.27234,2026,"official test, last cycle","FD003 rmse",17.49,arxiv.org/abs/2604.27234,yes
+C_cmapss,XGBoost,arXiv:2611.28759,2026,"official test, last cycle","FD004 rmse",30.38,arxiv.org/abs/2611.28759,yes

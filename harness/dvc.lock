@@ -1,0 +1,34 @@
+schema: '2.0'
+stages:
+  init_data:
+    cmd: python -m harness init-data
+    deps:
+    - path: harness/data.py
+      hash: md5
+      md5: 90768a5c4029fbc405a4f1b80e962c1b
+      size: 2491
+    outs:
+    - path: data/reference.csv
+      hash: md5
+      md5: 059e93cf6d315ea056ca87f0deccbd93
+      size: 215481
+    - path: data/stream_01.csv
+      hash: md5
+      md5: 13fe28e1e17eb5d74b1f8620d44846eb
+      size: 215419
+    - path: data/stream_02.csv
+      hash: md5
+      md5: a89c1bb6449721cb41788545b11b960e
+      size: 214608
+    - path: data/stream_03.csv
+      hash: md5
+      md5: f71686854f563e25bbb6704b5c16e952
+      size: 214455
+    - path: data/stream_04.csv
+      hash: md5
+      md5: ec6e5d355c8599e9506d5f38d9880e09
+      size: 214479
+    - path: data/stream_05.csv
+      hash: md5
+      md5: 0d3f395b5e2eb9914588e84b3e039d66
+      size: 214624
