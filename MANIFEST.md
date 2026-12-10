@@ -1,7 +1,7 @@
 # Artifact Archive — MANIFEST
 
-- 归档时间：2026-12-09；对应稿件：`paper/draft.md`（Draft v0.2+，含 E7、7 表 5 图 28 条参考文献）。
-- 归档范围：终版 harness 代码副本、E1/E2/E2a/E3/E6/E7 产出的全部 CSV/JSON/summary、loaders、实验驱动脚本、DRIVER-NOTES.md。
+- 归档时间：2026-12-09（2026-12-10 补充归档 E2b/E8 十种子产物）；对应稿件：`paper/draft.md`（Draft v0.4，E2b/E8 更新版）。
+- 归档范围：终版 harness 代码副本、E1/E2/E2a/E2b/E3/E6/E7/E8 产出的全部 CSV/JSON/summary、loaders、实验驱动脚本、DRIVER-NOTES.md。
 - 公开归档：已发布至 <https://github.com/SImplify-ai-create/industrial-autonomy-spectrum-artifacts>；发布前对本归档做了绝对路径安全清理（见 §3）。
 - 校验方式：逐文件 sha256；清单见文末。校验命令（PowerShell）：
   `Get-FileHash -Algorithm SHA256 <file>` 与下表比对。
@@ -14,7 +14,10 @@
 | Table 2（文献参考值） | `outputs/e1_outputs/table2_literature.csv`（另含 `data_check.json` / `data_check.md` 数据核对辅助件） |
 | §5.2 四臂前期对照（E2） | `outputs/e2_outputs/results.csv`；`outputs/e2_outputs/table3_four_arm.csv`；`outputs/e2_outputs/summary.md` |
 | Table 3（五臂阶梯）；Figure 2 | `outputs/e2a_outputs/table3_autonomy_ladder.csv`；`outputs/e2a_outputs/figure2_data.csv`；`outputs/e2a_outputs/results.csv`；`outputs/e2a_outputs/summary.md` |
+| Table 3 / §5.2 十种子扩展（E8） | `outputs/e8_outputs/table3_10seed.csv`；`outputs/e8_outputs/results.csv`；`outputs/e8_outputs/seed_diffs.csv`；`outputs/e8_outputs/statistics.md`；`outputs/e8_outputs/summary.md` |
+| §5.2b 动作空间×质量门析因（E2b） | `outputs/e2b_outputs/table3b_factorial.csv`；`outputs/e2b_outputs/table3b_factorial_10seed.csv`；`outputs/e2b_outputs/figure2b_data.csv`；`outputs/e2b_outputs/results.csv`；`outputs/e2b_outputs/results_10seed.csv`；`outputs/e2b_outputs/summary.md` |
 | Table 4（能力×约束）；Figure 4 | `outputs/e6_outputs/table4_capability_constraint.csv`；`outputs/e6_outputs/figure4_data.csv`；`outputs/e6_outputs/results.csv`；`outputs/e6_outputs/interaction.md`；`outputs/e6_outputs/summary.md` |
+| Table 4 / §5.3 十种子扩展（E8） | `outputs/e8_outputs/table4_10seed.csv`（统计明细与种子配对差值见 `statistics.md`、`seed_diffs.csv`） |
 | Figure 3（提示词版本曲线） | `outputs/e3_outputs/version_curves.csv`；`outputs/e3_outputs/discipline_table.json`；`outputs/e3_outputs/replay_A.json`；`outputs/e3_outputs/replay_B.json`；`outputs/e3_outputs/replay_C.json`；`outputs/e3_outputs/summary.md` |
 | Table 5（运行时与训练成本） | `outputs/e2a_outputs/summary.md`；`outputs/e6_outputs/summary.md`（另引用 `agent/纯agent/20261125-harnessv2/CPU-OPT-20261126.md`，该文件在原工程目录，未纳入本归档，见 §3） |
 | Table 6（鲁棒性与消融） | 依赖冻结的 dirty-data / c-kf 消融报告（位于原工程 `2026-11-19/` 目录，未纳入本归档，见 §3） |
@@ -35,7 +38,8 @@ artifact_archive/
 ├── loaders/
 ├── outputs/
 │   ├── e1_outputs/  ├── e2_outputs/  ├── e2a_outputs/
-│   ├── e3_outputs/  ├── e6_outputs/  └── e7_outputs/
+│   ├── e2b_outputs/  ├── e3_outputs/  ├── e6_outputs/
+│   ├── e7_outputs/  └── e8_outputs/
 ├── DRIVER-NOTES.md
 └── MANIFEST.md
 ```
@@ -62,7 +66,7 @@ artifact_archive/
 
 ## 5. 全量文件清单（sha256）
 
-共 270 个文件（不含 `harness\.git` 本地历史与 MANIFEST.md 自身；README.md 与 LICENSE 为发布时新增）。路径相对本归档根目录；大小单位字节。
+共 282 个文件（不含 `harness\.git` 本地历史与 MANIFEST.md 自身；README.md 与 LICENSE 为发布时新增；2026-12-10 补充 e2b_outputs 与 e8_outputs 各 6 个分析文件）。路径相对本归档根目录；大小单位字节。
 
 | 文件 | 字节 | sha256 |
 |---|---|---|
@@ -320,6 +324,12 @@ artifact_archive/
 | `outputs/e2a_outputs/results.csv` | 10802 | `8ab62302935e2ec60d2c75eb47b51b9f3840b10f8257e8aba2182e92308c2eb6` |
 | `outputs/e2a_outputs/summary.md` | 10255 | `2d19f8c8c84b877cd3b5f652f96eba9d957b00a30f120ecae30214e4bd2975fa` |
 | `outputs/e2a_outputs/table3_autonomy_ladder.csv` | 1801 | `8ffe0ba11d20c88780ea35dce9a54e625444db9af2742147907929d774211c52` |
+| `outputs/e2b_outputs/figure2b_data.csv` | 2694 | `886912957b850fe3f7be5b5057a71f4ef3c759adc3e1a5f4e3e3cb5300c8cf5a` |
+| `outputs/e2b_outputs/results.csv` | 13452 | `b385f9cbfcab34a37dd3dd9b5c4878c3978f465a08f58d983cd10d5691f9b0d4` |
+| `outputs/e2b_outputs/results_10seed.csv` | 48364 | `3d80c1c6fc557410e856d45b9b8c34c832cc1f86ba8827dafed958afd7ebc5e1` |
+| `outputs/e2b_outputs/summary.md` | 10236 | `c9fe4c00eb7077f90d24d55a1fff0d975586bab3a887d206210a6312b473b587` |
+| `outputs/e2b_outputs/table3b_factorial.csv` | 1590 | `c93fe5c486b03a18a14d05b5ca3dcce405b59bb4a6bb2453c98141c239033ef1` |
+| `outputs/e2b_outputs/table3b_factorial_10seed.csv` | 2399 | `b2b3a83bf0cf6c05a4becd9793bea0ded530cfc1a853c4451578a0faa30aa623` |
 | `outputs/e3_outputs/discipline_table.json` | 672 | `ae1ed8885e89d73a7dda037f516c59753ec50da706e4bc7ae1567ae6313d037b` |
 | `outputs/e3_outputs/replay_A.json` | 243275 | `05a1c00cdb54dfa9554c99ca8c92181fb3d3531041bd44cd439b50c044a077be` |
 | `outputs/e3_outputs/replay_B.json` | 83134 | `a332b69bd87f5213693d883094c116a301784759847613b5db64483253bca08f` |
@@ -335,4 +345,10 @@ artifact_archive/
 | `outputs/e7_outputs/results.csv` | 4436 | `d7f992dc8274c864872322b8d23419b2a7a7654ee3b2e0225a25c94026de74d0` |
 | `outputs/e7_outputs/summary.json` | 5094 | `cd6cf33da2e7802ce22bf7f0bcac7efa204c020c0548802c2dde97c3d640718c` |
 | `outputs/e7_outputs/summary.md` | 6649 | `af6b5eb73968b8191975b9f1258f753473daafdb1407efc625d7c916d73abe2f` |
+| `outputs/e8_outputs/results.csv` | 242061 | `391cd72d1353d59f154833674be03b23da508855a260889f173d710d52e6dc4b` |
+| `outputs/e8_outputs/seed_diffs.csv` | 2147 | `72b5939d1b2debad50e5a28b6f67d7affc5f0ca862bd6d659f875662b09977d2` |
+| `outputs/e8_outputs/statistics.md` | 7899 | `e238129f62d664cdd88db480f7b3781f9e1a7d284d0f0d6f5a921787f6d9d973` |
+| `outputs/e8_outputs/summary.md` | 2587 | `7801d68989a5521b79f450e2ff312d8d30c98804e6b90913133121e07fbf3db5` |
+| `outputs/e8_outputs/table3_10seed.csv` | 4199 | `7c6480822a327feb8d192f5c8cba880f6692e590ad779ef22f45c0b5f0135229` |
+| `outputs/e8_outputs/table4_10seed.csv` | 2229 | `37e65e37f64840acc01b6c230f5c936f2a0971acf7d51c5c84dfc8fab621eda2` |
 | `README.md` | 1839 | `c0a3f3406ead4f627f66763c520abacf4fd7a4dac875edb38fa7878a23a82667` |

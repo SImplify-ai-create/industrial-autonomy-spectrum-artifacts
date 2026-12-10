@@ -1,0 +1,14 @@
+﻿section,item,hidden_mean,hidden_std,n,per_seed_42,per_seed_43,per_seed_44,per_seed_45,per_seed_46,per_seed_47,per_seed_48,per_seed_49,per_seed_50,per_seed_51,sign_pos,sign_neg,sign_zero,sd,dz,t,p_t,p_perm,p_holm,note
+cell,narrow-strict,0.4173,0.1248,10,0.575371,0.364584,0.294061,0.555452,0.277145,0.366505,0.295153,0.34372,0.556305,0.544958,,,,,,,,,,agent-tight
+cell,narrow-none,0.4173,0.1248,10,0.575371,0.364584,0.294061,0.555452,0.277145,0.366505,0.295153,0.34372,0.556305,0.544958,,,,,,,,,,narrow-none
+cell,wide-strict,0.5158,0.1024,10,0.579598,0.364584,0.597806,0.552188,0.545624,0.506822,0.295153,0.57984,0.57006,0.566807,,,,,,,,,,wide-strict
+cell,wide-none,0.5618,0.0282,10,0.579598,0.530351,0.597806,0.552188,0.545624,0.506822,0.589136,0.57984,0.57006,0.566807,,,,,,,,,,agent-loosened
+effect,main_space,0.1215,0.11609730544753301,10,+0.0042,+0.0829,+0.3037,-0.0033,+0.2685,+0.1403,+0.1470,+0.2361,+0.0138,+0.0218,9,1,0,0.1161,1.047,3.31,0.00909,0.00391,0.01172,动作空间主效应：宽格均值−窄格均值（>0 宽空间有利）
+effect,main_gate,-0.023,0.0507629831033949,10,+0.0000,-0.0829,+0.0000,+0.0000,+0.0000,+0.0000,-0.1470,+0.0000,+0.0000,+0.0000,0,2,8,0.0508,-0.453,-1.432,0.18594,0.5,1,质量门主效应：strict 格均值−none 格均值（<0 闸门有害）
+effect,interaction,0.046,0.1015259662067898,10,+0.0000,+0.1658,+0.0000,+0.0000,+0.0000,+0.0000,+0.2940,+0.0000,+0.0000,+0.0000,2,0,8,0.1015,0.453,1.432,0.18594,0.5,1,交互：none 下空间效应 − strict 下空间效应（≈0 无交互）
+contrast,wide-none vs narrow-strict,0.1445,,10,,,,,,,,,,,,,,,1.136,3.593,0.00581,0.00391,不属Holm族,bundled: loosened vs tight（打包差）
+contrast,wide-none vs wide-strict,0.046,,10,,,,,,,,,,,,,,,0.453,1.432,0.18594,0.5,不属Holm族,gate alone @wide: none−strict（加闸门的损失）
+contrast,narrow-none vs narrow-strict,0.0,,10,,,,,,,,,,,,,,,0.0,,,—,不属Holm族,gate alone @narrow: none−strict（加闸门的损失）
+contrast,wide-none vs narrow-none,0.1445,,10,,,,,,,,,,,,,,,1.136,3.593,0.00581,0.00391,不属Holm族,space alone @none: wide−narrow
+contrast,wide-strict vs narrow-strict,0.0985,,10,,,,,,,,,,,,,,,0.78,2.468,0.03568,0.01562,不属Holm族,space alone @strict: wide−narrow
+contrast,wide-strict vs narrow-none,0.0985,,10,,,,,,,,,,,,,,,0.78,2.468,0.03568,0.01562,不属Holm族,cross: wide×strict vs narrow×none

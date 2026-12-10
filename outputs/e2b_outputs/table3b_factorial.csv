@@ -1,0 +1,14 @@
+﻿section,item,hidden_mean,hidden_std,seeds_42,seeds_43,seeds_44,t,p_t,p_wilcoxon,cohen_d,n,note
+cell,narrow-strict (narrow×strict),0.4113,0.1464,0.575371,0.364584,0.294061,,,,,3,agent-tight
+cell,narrow-none (narrow×none),0.4113,0.1464,0.575371,0.364584,0.294061,,,,,3,narrow-none
+cell,wide-strict (wide×strict),0.5140,0.1297,0.579598,0.364584,0.597806,,,,,3,wide-strict
+cell,wide-none (wide×none),0.5693,0.0349,0.579598,0.530351,0.597806,,,,,3,agent-loosened
+effect,main_space,0.1303,0.1553,,,,1.453,0.2833,,0.839,3,动作空间主效应：宽格均值−窄格均值（>0 宽空间有利）
+effect,main_gate,-0.0276,0.0479,,,,-1.0,0.4226,,-0.577,3,质量门主效应：strict 格均值−none 格均值（<0 闸门有害）
+effect,interaction,0.0553,0.0957,,,,1.0,0.4226,,0.577,3,交互：none 下空间效应 − strict 下空间效应（≈0 无交互）
+contrast,wide-none vs narrow-strict,0.5693,0.0349,,,,1.824,0.2096,0.25,1.053,3,bundled: loosened vs tight（打包差）
+contrast,wide-none vs wide-strict,0.5693,0.0349,,,,1.0,0.4226,1.0,0.577,3,gate alone @wide: none−strict（加闸门的损失）
+contrast,narrow-none vs narrow-strict,0.4113,0.1464,,,,,,,0.0,3,gate alone @narrow: none−strict（加闸门的损失）
+contrast,wide-none vs narrow-none,0.5693,0.0349,,,,1.824,0.2096,0.25,1.053,3,space alone @none: wide−narrow
+contrast,wide-strict vs narrow-strict,0.5140,0.1297,,,,1.021,0.4147,0.5,0.589,3,space alone @strict: wide−narrow
+contrast,wide-strict vs narrow-none,0.5140,0.1297,,,,1.021,0.4147,0.5,0.589,3,cross: wide×strict vs narrow×none
